@@ -1,0 +1,9 @@
+/Users/vinceandrei24/pos_sqlite/pos_gui/build/CMakeFiles/PosGuiApp.dir
+/Users/vinceandrei24/pos_sqlite/pos_gui/build/CMakeFiles/edit_cache.dir
+/Users/vinceandrei24/pos_sqlite/pos_gui/build/CMakeFiles/rebuild_cache.dir
+/Users/vinceandrei24/pos_sqlite/pos_gui/build/CMakeFiles/list_install_components.dir
+/Users/vinceandrei24/pos_sqlite/pos_gui/build/CMakeFiles/install.dir
+/Users/vinceandrei24/pos_sqlite/pos_gui/build/CMakeFiles/install/local.dir
+/Users/vinceandrei24/pos_sqlite/pos_gui/build/CMakeFiles/install/strip.dir
+/Users/vinceandrei24/pos_sqlite/pos_gui/build/CMakeFiles/PosGuiApp_autogen_timestamp_deps.dir
+/Users/vinceandrei24/pos_sqlite/pos_gui/build/CMakeFiles/PosGuiApp_autogen.dir
